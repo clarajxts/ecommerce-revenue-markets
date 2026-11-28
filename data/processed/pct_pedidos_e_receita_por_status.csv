@@ -1,0 +1,4 @@
+bloco_status,qtd_pedidos,pct_pedidos,valor_total,pct_receita
+delivered,"35579",71.16,6651504.29,71.06
+em_andamento (processing/shipped),"9858",19.72,1857697.51,19.85
+perdido (cancelled/refunded),"4563",9.13,850650.33,9.09
