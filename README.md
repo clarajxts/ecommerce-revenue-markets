@@ -62,3 +62,5 @@ A aba de relatório consolida a seleção por país com a evolução mensal da r
 - `assets/img/` --- Captura de tela da planilha Excel finalizada.
 - `sql/` --- Consultas SQL.
 - `analise_mercados_2025.xlsx` --- Arquivo do Excel.
+
+#### **Fonte dos Dados:** [Dataset original](https://cotera.co/datasets/library/sample-ecommerce-orders)
